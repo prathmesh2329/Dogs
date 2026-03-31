@@ -1,0 +1,22 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(to right, #f8b500, #fceabb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: honeydew;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+.image{
+    border-radius: 10px;
+    max-width: 200px;
+}
+p{
+    font-weight: bold;
+}
